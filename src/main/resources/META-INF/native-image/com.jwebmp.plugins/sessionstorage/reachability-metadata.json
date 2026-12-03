@@ -1,0 +1,27 @@
+{
+  "reflection": [
+    {
+      "type": "com.jwebmp.plugins.security.sessionstorage.implementations.SessionStorageProvider",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "fields": [
+        {
+          "name": "stringProvider"
+        }
+      ]
+    },
+    {
+      "type": "com.jwebmp.plugins.security.sessionstorage.implementations.SessionStorageStringProvider",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    }
+  ]
+}
